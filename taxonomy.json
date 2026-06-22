@@ -1,0 +1,13 @@
+{
+  "instructions": "These are corporate expense transactions to be sorted into accounting categories for the general ledger. Use the merchant and description together. When the merchant alone is ambiguous (e.g. a big-box retailer that could be office supplies or electronics), lean on the description and amount.",
+  "categories": [
+    { "name": "Travel",          "description": "Airfare, hotels, rideshare, trains, rental cars, tolls, parking." },
+    { "name": "Meals",           "description": "Restaurants, coffee, catering, client dinners, food delivery." },
+    { "name": "Software",        "description": "SaaS subscriptions, cloud hosting, developer tools, licenses." },
+    { "name": "OfficeSupplies",  "description": "Stationery, printer ink, furniture, small office equipment." },
+    { "name": "Marketing",       "description": "Ads, sponsorships, events, design services, promotional swag." },
+    { "name": "Utilities",       "description": "Electricity, water, internet, phone, recurring facility bills." },
+    { "name": "Payroll",         "description": "Salaries, contractor payouts, payroll-processor fees, benefits." },
+    { "name": "Other",           "description": "Anything that does not clearly fit the categories above." }
+  ]
+}

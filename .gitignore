@@ -1,0 +1,9 @@
+# build artifacts
+/stupid-game
+*.exe
+
+# run output
+out.csv
+
+# env
+.env
